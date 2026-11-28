@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Shivang Mahi
 
-<!--
-**Shivang09099/Shivang09099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer | Frontend Developer | Computer Science student**
 
-Here are some ideas to get you started:
+I'm pursuing a B.Tech in Computer Science and Engineering after completing a diploma in CSE. I build web applications with Python and Django, and enjoy creating clear, user-friendly interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[ProjectVault](https://github.com/Shivang09099/projectVault)** - An end-to-end student project showcase platform built with Django, Django REST Framework, PostgreSQL, Cloudinary, HTML, and Tailwind CSS. Includes project discovery, filters, profiles, and dashboards.
+- **NGP_Connect** - Team web application; contributed to the frontend. The project is deployed on PythonAnywhere.
+- **VasAQ** - Air quality analytics platform; contributed frontend pages for a Flask application using Tailwind CSS.
+
+## Skills
+
+- **Languages:** Python, C
+- **Frontend:** HTML, CSS, Tailwind CSS
+- **Backend:** Django, Django REST Framework, Flask, REST APIs
+- **Database:** PostgreSQL
+- **Tools and platforms:** Git, GitHub, Cloudinary, PythonAnywhere
+
+## Experience
+
+- **Python Intern - JMC Computers** - June 2025
+- **Web Development Intern - Unbound Byte Solution** - November 2024
+
+## Education
+
+- **B.Tech, Computer Science and Engineering** - Greater Noida Institute of Technology - Expected 2029
+- **Diploma, Computer Science and Engineering** - New Government Polytechnic, Patna - Completed 2026
+
+I'm looking for an entry-level Web Developer or Frontend Developer opportunity where I can keep learning and contribute to useful products.
