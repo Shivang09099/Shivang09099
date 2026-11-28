@@ -7,8 +7,8 @@ I'm pursuing a B.Tech in Computer Science and Engineering after completing a dip
 ## Projects
 
 - **[ProjectVault](https://github.com/Shivang09099/projectVault)** - An end-to-end student project showcase platform built with Django, Django REST Framework, PostgreSQL, Cloudinary, HTML, and Tailwind CSS. Includes project discovery, filters, profiles, and dashboards.
-- **NGP_Connect** - Team web application; contributed to the frontend. The project is deployed on PythonAnywhere.
-- **VasAQ** - Air quality analytics platform; contributed frontend pages for a Flask application using Tailwind CSS.
+- **[NGP_Connect](https://github.com/Suraj-Gond/NGP_Connect)** - Team web application; contributed to the frontend. The project is deployed on PythonAnywhere.
+- **[VasAQ](https://github.com/Suraj-Gond/VasAQ)** - Air quality analytics platform; contributed frontend pages for a Flask application using Tailwind CSS.
 
 ## Skills
 
