@@ -13,7 +13,7 @@ I'm pursuing a B.Tech in Computer Science and Engineering after completing a dip
 ## Skills
 
 - **Languages:** Python, C
-- **Frontend:** HTML, CSS, Tailwind CSS
+- **Frontend:** HTML, CSS, Tailwind CSS ,  React JS
 - **Backend:** Django, Django REST Framework, Flask, REST APIs
 - **Database:** PostgreSQL
 - **Tools and platforms:** Git, GitHub, Cloudinary, PythonAnywhere
