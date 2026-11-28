@@ -1,6 +1,6 @@
 # Hi, I'm Shivang Mahi
 
-**Web Developer | Frontend Developer | Computer Science student**
+**SSC JE Department Head at Set2Score | Web Developer | Frontend Developer | Computer Science student**
 
 I'm pursuing a B.Tech in Computer Science and Engineering after completing a diploma in CSE. I build web applications with Python and Django, and enjoy creating clear, user-friendly interfaces.
 
@@ -13,13 +13,15 @@ I'm pursuing a B.Tech in Computer Science and Engineering after completing a dip
 ## Skills
 
 - **Languages:** Python, C
-- **Frontend:** HTML, CSS, Tailwind CSS ,  React JS
+- **Frontend:** HTML, CSS, Tailwind CSS, React JS
 - **Backend:** Django, Django REST Framework, Flask, REST APIs
 - **Database:** PostgreSQL
 - **Tools and platforms:** Git, GitHub, Cloudinary, PythonAnywhere
 
 ## Experience
 
+- **Department Head, SSC JE - Set2Score** - 2+ years (Present)
+  - Lead the SSC JE department and oversee question-bank organization and review.
 - **Python Intern - JMC Computers** - June 2025
 - **Web Development Intern - Unbound Byte Solution** - November 2024
 
