@@ -16,6 +16,7 @@ I'm pursuing a B.Tech in Computer Science and Engineering after completing a dip
 - **Frontend:** HTML, CSS, Tailwind CSS, React JS
 - **Backend:** Django, Django REST Framework, Flask, REST APIs
 - **Database:** PostgreSQL
+- **Typesetting:** LaTeX
 - **Tools and platforms:** Git, GitHub, Cloudinary, PythonAnywhere
 
 ## Experience
